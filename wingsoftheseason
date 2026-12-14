@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "appId": "ca-app-pub-0000000000000000~0000000000",
-  "rewarded": "ca-app-pub-0000000000000000/0000000000",
-  "interstitial": "ca-app-pub-0000000000000000/0000000000",
+  "appId": "ca-app-pub-9572094181706154~9570449747",
+  "rewarded": "ca-app-pub-9572094181706154/3853021925",
+  "interstitial": "ca-app-pub-9572094181706154/6454125378",
   "rewardedBonusPercent": 100,
   "interstitialEveryRuns": 3,
   "interstitialCooldownSeconds": 240,
